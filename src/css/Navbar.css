@@ -12,6 +12,15 @@
   font-weight: bold;
 }
 
+.navbar-brand a {
+  color: #ffffff;
+  letter-spacing: 0.03em;
+}
+
+.navbar-brand a span {
+  color: #e50914;
+}
+
 .navbar-links {
   display: flex;
   gap: 2rem;
@@ -21,11 +30,30 @@
   font-size: 1rem;
   padding: 0.5rem 1rem;
   border-radius: 4px;
-  transition: background-color 0.2s;
+  color: #cccccc;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .nav-link:hover {
   background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.nav-link.active {
+  background-color: #e50914;
+  color: #ffffff;
+}
+
+.nav-badge {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
 }
 
 @media (max-width: 768px) {

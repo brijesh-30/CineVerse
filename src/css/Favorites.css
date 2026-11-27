@@ -4,12 +4,51 @@
   box-sizing: border-box;
 }
 
-.favorites h2 {
+.favorites-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   margin-bottom: 2rem;
-  text-align: center;
-  font-size: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.favorites h2 {
+  margin: 0;
+  font-size: 2.2rem;
   color: #ffffff;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.clear-favorites-btn {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.clear-favorites-btn:hover {
+  background-color: rgba(229, 9, 20, 0.85);
+  border-color: #e50914;
+}
+
+.browse-movies-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #e50914;
+  color: #ffffff;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.browse-movies-link:hover {
+  background-color: #f40612;
+  color: #ffffff;
 }
 
 .favorites-empty {
